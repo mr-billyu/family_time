@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>__TITLE__</title>
+
+<style>
+
+body {
+  font-family: Georgia, serif;
+}
+
+div.top {
+  position: relative;
+  width: 300px;
+  height: 375px;
+  border-top: 3px solid #73AD21;
+  border-left: 3px solid #73AD21;
+  border-right: 3px solid #73AD21;
+  overflow: hidden;
+}
+
+div.top img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+div.bottom {
+  position: relative;
+  height: 153px;
+  width: 306px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  border-top: 1px solid grey;
+  border-left: 3px solid #73AD21;
+  border-right: 3px solid #73AD21;
+  border-bottom: 3px solid #73AD21;
+  box-sizing: border-box;
+  padding: 8px;
+}
+
+#items {
+  line-height: 1.4;
+}
+
+#items p:first-child {
+  margin-top: 0;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<h4>__TITLE__</h4>
+
+
+<div class="top">
+
+<img src="data:__IMAGE_TYPE__;base64,__IMAGE_BASE64__">
+
+</div>
+
+
+<div class="bottom">
+
+  <div id="items"></div>
+
+</div>
+
+
+<script>
+
+/*
+ * Items are embedded directly in this HTML file.
+ *
+ * Each item was converted from Markdown to HTML
+ * by build_page.py.
+ */
+
+const ITEMS = __ITEMS_JSON__;
+
+
+const INTERVAL = "__INTERVAL__";
+
+
+function getIntervalSeconds() {
+
+  // 0 means choose based on the exact current time.
+  if (INTERVAL === "0") {
+    return 0;
+  }
+
+  const match = INTERVAL.match(/^(\d+)([smhd])$/);
+
+  if (!match) {
+    console.error("Invalid interval:", INTERVAL);
+    return 0;
+  }
+
+  const amount = Number(match[1]);
+  const unit = match[2];
+
+  switch (unit) {
+    case "s":
+      return amount;
+
+    case "m":
+      return amount * 60;
+
+    case "h":
+      return amount * 60 * 60;
+
+    case "d":
+      return amount * 60 * 60 * 24;
+  }
+
+  return 0;
+}
+
+
+function getIndex(items) {
+
+  const intervalSeconds = getIntervalSeconds();
+
+  // If interval is 0, use Math.random(). Supposedly this will give
+  // a better result than Date.now().
+  if (intervalSeconds === 0) {
+    return Math.floor(Math.random() * items);
+  }
+
+  // Determine which interval we are currently in.
+  const intervalNumber =
+      Math.floor(Date.now() / 1000 / intervalSeconds);
+
+  return intervalNumber % items;
+}
+
+function showItem() {
+
+  const index = getIndex(ITEMS.length);
+
+  // The selected item is already HTML.
+  document.getElementById("items").innerHTML =
+      ITEMS[index];
+}
+
+
+// Select an item when the page loads.
+
+showItem();
+
+</script>
+
+
+</body>
+
+</html>
