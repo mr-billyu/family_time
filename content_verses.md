@@ -117,6 +117,10 @@ Luke 1:37 - For with God nothing will be impossible.
 
 &&
 
+Luke 22:42 - Father, if you are willing, remove this chalice from me; nevertheless not my will, but yours, be done.
+
+&&
+
 Matthew 6:34 - Therefore do not be anxious about tomorrow, for tomorrow will be anxious for itself. Let the day's own trouble be sufficient for the day.
 
 &&
@@ -274,6 +278,10 @@ Psalms 145:18-19
 18 The LORD is near to all who call upon him, to all who call upon him in truth.
 
 19 He fulfills the desire of all who fear him, he also hears their cry, and saves them.
+
+&&
+
+Rom 8:28 - We know that in everything God works for good with those who love him, who are called according to his purpose.
 
 &&
 
