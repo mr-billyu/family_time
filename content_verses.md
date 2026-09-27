@@ -52,6 +52,10 @@ Ezekiel 37:27 - My dwelling place shall be with them; and I will be their God, a
 
 &&
 
+Galatians 6:7 - Do not be deceived; God is not mocked, for whatever one sows, that will he also reap.
+
+&&
+
 Hebrews 2:6 - What is man that you are mindful of him, or the son of man, that you care for him?
 
 &&
@@ -135,6 +139,10 @@ For every one who asks receives, and he who seeks finds, and to him who knocks i
 
 &&
 
+Matthew 7:24 - Everyone then who hears these words of mine and does them will be like a wise man who built his house on the rock.
+
+&&
+
 Matthew 11:28 - Come to me, all who labor and are heavy laden, and I will give you rest.
 
 &&
@@ -209,43 +217,31 @@ Psalms 34:19 - Many are the afflictions of the righteous; but the LORD delivers 
 
 &&
 
-Psalms 62:8 - Trust in him at all times, O people; pour out your heart before him; God is a refuge for us.
+Psalms 37:1-2 -Do not fret because of evildoers, nor be envious of the workers of iniquity. For they shall soon be cut down like the grass, and wither as the green herb.
 
 &&
 
-Psalms 91:1-16
+Psalms 37:3 - Trust in the LORD, and do good; so you will dwell in the land, and enjoy security.
 
-1 He who dwells in the shelter of the Most High, who abides in the shadow of the Almighty,
+&&
 
-2 will say to the LORD, "My refuge and my fortress; my God, in whom I trust."
+Psalms 37:4 - Delight yourself in the LORD, and he will give you the desires of your heart.
 
-3 For he will deliver you from the snare of the fowler and from the deadly pestilence;
+&&
 
-4 he will cover you with his pinions, and under his wings you will find refuge; his faithfulness is a shield and buckler.
+Psalms 37:5-6 - Commit your way to the LORD; trust in him, and he will act. He will make your righteousness shine like the dawn, and the justice of your cause like the noonday.
 
-5 You will not fear the terror of the night, nor the arrow that flies by day,
+&&
 
-6 nor the pestilence that stalks in darkness, nor the destruction that wastes at noonday.
+Psalms 37:7 - Be still before the LORD, and wait patiently for him; fret not yourself over the one who prospers in his way, over the man who carries out evil devices!
 
-7 A thousand may fall at your side, ten thousand at your right hand; but it will not come near you.
+&&
 
-8 You will only look with your eyes and see the recompense of the wicked.
+Psalms 37:8 - Refrain from anger, and forsake wrath! Fret not yourself; it tends only to evil.
 
-9 Because you have made the LORD your refuge, the Most High your habitation,
+&&
 
-10 no evil shall befall you, no scourge come near your tent.
-
-11 For he will give his angels charge of you to guard you in all your ways.
-
-12 On their hands they will bear you up, lest you dash your foot against a stone.
-
-13 You will tread on the lion and the adder, the young lion and the serpent you will trample under foot.
-
-14 Because he cleaves to me in love, I will deliver him; I will protect him, because he knows my name.
-
-15 When he calls to me, I will answer him; I will be with him in trouble, I will rescue him and honor him.
-
-16 With long life I will satisfy him, and show him my salvation.
+Psalms 62:8 - Trust in him at all times, O people; pour out your heart before him; God is a refuge for us.
 
 &&
 
@@ -351,6 +347,3 @@ Whenever we are doing well we are always doing enough and doing it sufficiently 
 
 &&
 
-St. Francis de Sales says that the presentiment of evil and uneasiness of mind we sometime feel without any cause is caused by the holy angels giving us notice of some threatened evil, that we may pray and avert it. This is a very important  piece of knowledge in the spiritual life,  which all  would do well to remember carefully and take advantage of the proffered warning.
-
-&&
