@@ -1,3 +1,7 @@
+1 Corithinians 2:9 - But, as it is written, "What no eye has seen, nor ear heard, nor the human heart conceived, what God has prepared for those who love him."
+
+&&
+
 1 Corinthians 3:16
 Do you not know that you are God’s temple and that God’s Spirit dwells in you?
 
