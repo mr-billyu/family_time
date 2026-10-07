@@ -319,7 +319,7 @@ Each minute of life has its peculiar duty-regardless of the appearance that minu
 
 &&
 
-When you pray, when you do your duty, you are making deposits in the eternal bank where it will last forever.
+When you pray, when you sacrifice, when you do your duty, you are making deposits in the eternal bank where it will last forever.
 
 &&
 
