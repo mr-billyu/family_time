@@ -68,6 +68,22 @@ Hebrews 4:16 - Let us then with confidence draw near to the throne of grace, tha
 
 &&
 
+James 2:26 - For as the body apart from the spirit is dead, so faith apart from works is dead.
+
+&&
+
+James 4:8 - Draw near to God and he will draw near to you.
+
+&&
+
+John 14:23 - If a man loves me, he will keep my word, and my Father will love him, and we will come to him and make our home with him.
+ 
+&&
+
+John 15:9 - As the Father has loved me, so have I loved you; abide in my love.
+
+&&
+
 Isaiah 26:3-4
 
 3 You keep him in perfect peace, whose mind is stayed on you, because he trusts in you. 
@@ -180,6 +196,14 @@ Psalms 12:7-8
 7 Do, O LORD protect us, guard us forever from this generation. 
 
 8 On every side the wicked prowl, as vileness is exalted among the sons of men.
+
+&&
+
+Psalms 25:2 - O my God, in you I trust, let me not be put to shame; let not my enemies exult over me.
+
+&&
+
+Psalms 25:17 - Relieve the troubles of my heart, an bring me out of my distresses.
 
 &&
 
