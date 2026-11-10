@@ -68,27 +68,15 @@ Hebrews 4:16 - Let us then with confidence draw near to the throne of grace, tha
 
 &&
 
-James 2:26 - For as the body apart from the spirit is dead, so faith apart from works is dead.
+Isaiah 26:3 - You keep him in perfect peace, whose mind is stayed on you, because he trust in you.
 
 &&
 
-James 4:8 - Draw near to God and he will draw near to you.
+Isaiah 26:4 - Trust in the Lord for ever, for the Lord God is an everlasting rock.
 
 &&
 
-John 14:23 - If a man loves me, he will keep my word, and my Father will love him, and we will come to him and make our home with him.
- 
-&&
-
-John 15:9 - As the Father has loved me, so have I loved you; abide in my love.
-
-&&
-
-Isaiah 26:3-4
-
-3 You keep him in perfect peace, whose mind is stayed on you, because he trusts in you. 
-
-4 Trust in the LORD for ever, for the LORD GOD is an everlasting rock.
+Isaiah 41:10 - Do not fear: I am with you; do not be anxious: I am your God. I will strengthen you, I will help you, I will uphold you with my victorious right hand.
 
 &&
 
@@ -100,6 +88,10 @@ Isaiah 55:8 - For my thoughts are not your thoughts, neither are your ways my wa
 
 &&
 
+James 2:26 - For as the body apart from the spirit is dead, so faith apart from works is dead.
+
+&&
+
 James 4:8 - Draw near to God and he will draw near to you.
 
 &&
@@ -108,15 +100,11 @@ Jerimiah 10:24 - Correct me O Lord, but in just measure; not in your anger, lest
 
 &&
 
-Jerimiah 17:5-8
+Jerimiah 17:5-6 - Thus says the Lord: "Cursed is the man who trusts in man and makes flesh his arm, whose heart turns away from the Lord. He is like a shrub in the desert, and shall not see any good come. He shall dwell in the parched places of the wilderness, in an uninhabited salt land. 
 
-5 Thus says the Lord: "Cursed is the man who trusts in man and makes flesh his arm, whose heart turns away from the Lord. 
+&&
 
-6 He is like a shrub in the desert, and shall not see any good come. 
-
-7 He shall dwell in the parched places of the wilderness, in an uninhabited salt land." 
-
-8"Blessed is the man who trusts in the Lord, whose trust is the Lord. He is like a tree planted by water, that sends out its roots by the stream, and does not fear when heat comes, for its leaves remain green, and is not anxious in the year of drought, for it does not cease to bear fruit."
+Jerimiah 17:7-8 - Blessed is the man who trusts in the Lord, whose trust is the Lord. He is like a tree planted by water, that sends out its roots by the stream, and does not fear when heat comes, for its leaves remain green, and is not anxious in the year of drought, for it does not cease to bear fruit.
 
 &&
 
@@ -132,8 +120,22 @@ John 14:13-14
 
 &&
 
+John 14:23 - If a man loves me, he will keep my word, and my Father will love him, and we will come to him and make our home with him.
+ 
+&&
+
+John 15:9 - As the Father has loved me, so have I loved you; abide in my love.
+
+&&
+
 John 15:9
 As the Father has loved me, so have I loved you; abide in my love.
+
+&&
+
+&&
+
+Joshua 1:9 - I command you: be strong and steadfast! Do not fear nor be dismayed, for the LORD, your God, is with you wherever you go.
 
 &&
 
@@ -149,8 +151,7 @@ Matthew 6:34 - Therefore do not be anxious about tomorrow, for tomorrow will be 
 
 &&
 
-Matthew 7:7
-Ask, and it will be given you; seek, and you will find; knock, and it will be opened to you.
+Matthew 7:7 - Ask, and it will be given you; seek, and you will find; knock, and it will be opened to you.
 
 &&
 
