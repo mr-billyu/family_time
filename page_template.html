@@ -5,6 +5,10 @@
 
 <meta charset="UTF-8">
 
+<!--
+  Tell the phone browser to use the actual width of the phone
+  rather than pretending the page is a desktop-sized page.
+-->
 <meta name="viewport"
       content="width=device-width, initial-scale=1.0">
 
@@ -12,48 +16,186 @@
 
 <style>
 
-body {
-  font-family: Georgia, serif;
+/*
+ * box-sizing makes width and height calculations easier to understand.
+ * Borders and padding are included in the specified size.
+ */
+* {
+  box-sizing: border-box;
 }
 
-div.top {
-  position: relative;
-  width: 300px;
-  height: 375px;
-  border-top: 3px solid #73AD21;
-  border-left: 3px solid #73AD21;
-  border-right: 3px solid #73AD21;
+
+/*
+ * html and body are made to fill the available phone screen.
+ *
+ * 100dvh means "100% of the currently visible screen height."
+ * This is useful on phones because the browser's address bar can
+ * appear and disappear as the user scrolls.
+ */
+html,
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+}
+
+
+/*
+ * The body is a vertical flex container.
+ *
+ * This means the page consists of:
+ *
+ *   1. The title
+ *   2. The image area
+ *   3. The item/text area
+ *
+ * The bottom area can then automatically use whatever space
+ * remains on the phone.
+ */
+body {
+  font-family: Georgia, serif;
+
+  display: flex;
+  flex-direction: column;
+
+  height: 100vh;
+  height: 100dvh;
+
+  padding: 8px;
+  gap: 8px;
+
   overflow: hidden;
 }
 
-div.top img {
+
+/*
+ * The title does not grow or shrink.
+ * It simply takes the space it needs.
+ */
+h4 {
+  margin: 0;
+  padding: 4px;
+
+  text-align: center;
+
+  flex: 0 0 auto;
+}
+
+
+/*
+ * TOP IMAGE AREA
+ *
+ * The image area is allowed to be only as large as necessary
+ * for the image.
+ *
+ * "flex: 0 0 auto" means:
+ *   - don't grow
+ *   - don't shrink unnecessarily
+ *   - use the natural size of the contents
+ */
+div.top {
+  flex: 0 0 auto;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /*
+   * The width is now the width of the phone rather than
+   * a fixed 300 pixels.
+   */
   width: 100%;
-  height: 100%;
+
+  border: 3px solid #73AD21;
+
+  overflow: hidden;
+}
+
+/*
+ * TOP IMAGE AREA
+ *
+ * Allow the image section to use up to 80% of the
+ * available page height.
+ *
+ * It can shrink if more room is needed for the
+ * bottom section.
+ */
+div.top {
+  flex: 0 1 80%;
+
+  min-height: 0;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border: 3px solid #73AD21;
+  overflow: hidden;
+}
+
+
+/*
+ * IMAGE
+ *
+ * Never enlarge the image beyond its natural size.
+ * Shrink it only when necessary to fit the available area.
+ */
+div.top img {
+  max-width: 100%;
+  max-height: 100%;
+
+  width: auto;
+  height: auto;
+
   object-fit: contain;
   display: block;
 }
 
+/*
+ * BOTTOM / ITEMS AREA
+ *
+ * This is the important part.
+ *
+ * "flex: 1" tells the browser:
+ *
+ *     Give this section all the remaining vertical space.
+ *
+ * Therefore, if a phone has a larger screen, this section
+ * automatically becomes taller.
+ */
 div.bottom {
-  position: relative;
-  height: 153px;
-  width: 306px;
+  flex: 1 1 auto;
+
+  min-height: 0;
+
+  width: 100%;
+
   overflow-x: hidden;
   overflow-y: auto;
-  border-top: 1px solid grey;
-  border-left: 3px solid #73AD21;
-  border-right: 3px solid #73AD21;
-  border-bottom: 3px solid #73AD21;
-  box-sizing: border-box;
+
+  border: 3px solid #73AD21;
+
   padding: 8px;
 }
 
+
+/*
+ * Spacing between lines/paragraphs in the displayed item.
+ */
 #items {
   line-height: 1.4;
 }
 
+
+/*
+ * Remove the extra top space that browsers normally put
+ * before the first paragraph.
+ */
 #items p:first-child {
   margin-top: 0;
 }
+
 
 </style>
 
@@ -65,13 +207,27 @@ div.bottom {
 <h4>__TITLE__</h4>
 
 
+<!--
+  TOP SECTION
+
+  The image is inserted by build_page.py as base64 data.
+-->
 <div class="top">
 
-<img src="data:__IMAGE_TYPE__;base64,__IMAGE_BASE64__">
+  <img src="data:__IMAGE_TYPE__;base64,__IMAGE_BASE64__">
 
 </div>
 
 
+<!--
+  BOTTOM SECTION
+
+  This section automatically expands to fill all remaining
+  space on the phone.
+
+  If the content is taller than the available space,
+  the user can scroll vertically.
+-->
 <div class="bottom">
 
   <div id="items"></div>
@@ -112,6 +268,7 @@ function getIntervalSeconds() {
   const unit = match[2];
 
   switch (unit) {
+
     case "s":
       return amount;
 
@@ -133,31 +290,40 @@ function getIndex(items) {
 
   const intervalSeconds = getIntervalSeconds();
 
-  // If interval is 0, use Math.random(). Supposedly this will give
-  // a better result than Date.now().
+  /*
+   * If interval is 0, use Math.random().
+   * Supposedly this will give a better result
+   * than Date.now().
+   */
   if (intervalSeconds === 0) {
     return Math.floor(Math.random() * items);
   }
 
-  // Determine which interval we are currently in.
+  /*
+   * Determine which interval we are currently in.
+   */
   const intervalNumber =
       Math.floor(Date.now() / 1000 / intervalSeconds);
 
   return intervalNumber % items;
 }
 
+
 function showItem() {
 
   const index = getIndex(ITEMS.length);
 
-  // The selected item is already HTML.
+  /*
+   * The selected item is already HTML.
+   */
   document.getElementById("items").innerHTML =
       ITEMS[index];
 }
 
 
-// Select an item when the page loads.
-
+/*
+ * Select an item when the page loads.
+ */
 showItem();
 
 </script>
@@ -166,3 +332,4 @@ showItem();
 </body>
 
 </html>
+```

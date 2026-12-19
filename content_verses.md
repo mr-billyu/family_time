@@ -128,18 +128,15 @@ John 15:9 - As the Father has loved me, so have I loved you; abide in my love.
 
 &&
 
-John 15:9
-As the Father has loved me, so have I loved you; abide in my love.
-
-&&
-
-&&
-
 Joshua 1:9 - I command you: be strong and steadfast! Do not fear nor be dismayed, for the LORD, your God, is with you wherever you go.
 
 &&
 
 Luke 1:37 - For with God nothing will be impossible.
+
+&&
+
+Luke 11:28 - But he said, "Blessed rather are those who hear the word of God and keep it!"
 
 &&
 
@@ -154,8 +151,8 @@ Matthew 6:34 - Therefore do not be anxious about tomorrow, for tomorrow will be 
 Matthew 7:7 - Ask, and it will be given you; seek, and you will find; knock, and it will be opened to you.
 
 &&
+Cd
 
-Matthew 7:8
 For every one who asks receives, and he who seeks finds, and to him who knocks it will be opened.
 
 &&
