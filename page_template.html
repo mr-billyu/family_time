@@ -24,7 +24,6 @@
   box-sizing: border-box;
 }
 
-
 /*
  * html and body are made to fill the available phone screen.
  *
@@ -38,7 +37,6 @@ body {
   width: 100%;
   height: 100%;
 }
-
 
 /*
  * The body is a vertical flex container.
@@ -66,7 +64,6 @@ body {
 
   overflow: hidden;
 }
-
 
 /*
  * The title does not grow or shrink.
@@ -111,18 +108,14 @@ div.top {
   overflow: hidden;
 }
 
+
 /*
  * TOP IMAGE AREA
  *
- * Allow the image section to use up to 80% of the
- * available page height.
- *
- * It can shrink if more room is needed for the
- * bottom section.
+ * Uses 75% of the available space below the title.
  */
 div.top {
-  flex: 0 1 80%;
-
+  flex: 3 1 0;
   min-height: 0;
   width: 100%;
 
@@ -134,12 +127,12 @@ div.top {
   overflow: hidden;
 }
 
-
 /*
  * IMAGE
  *
- * Never enlarge the image beyond its natural size.
- * Shrink it only when necessary to fit the available area.
+ * Keeps its original proportions.
+ * Shrinks if necessary to fit the top area.
+ * Never enlarges beyond its natural dimensions.
  */
 div.top img {
   max-width: 100%;
@@ -152,33 +145,24 @@ div.top img {
   display: block;
 }
 
+
 /*
- * BOTTOM / ITEMS AREA
+ * BOTTOM TEXT AREA
  *
- * This is the important part.
- *
- * "flex: 1" tells the browser:
- *
- *     Give this section all the remaining vertical space.
- *
- * Therefore, if a phone has a larger screen, this section
- * automatically becomes taller.
+ * Uses 25% of the available space below the title.
+ * Scrolls vertically if the text is too long.
  */
 div.bottom {
-  flex: 1 1 auto;
-
+  flex: 1 1 0;
   min-height: 0;
-
   width: 100%;
 
   overflow-x: hidden;
   overflow-y: auto;
 
   border: 3px solid #73AD21;
-
   padding: 8px;
 }
-
 
 /*
  * Spacing between lines/paragraphs in the displayed item.
