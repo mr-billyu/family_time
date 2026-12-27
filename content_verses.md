@@ -373,3 +373,51 @@ Whenever we are doing well we are always doing enough and doing it sufficiently 
 
 &&
 
+O Holy Spirit, Beloved of my soul I adore You. Enlighten me, guide me, strengthen and console me. Tell me what I ought to do and command me to do it. I promise, with Your help, to submit to everything that You allow to happen to me. Just show me what is Your will,O Holy Spirit.
+
+&&
+
+Say a Hail Mary for your family.
+
+&&
+
+Thank God for something.
+
+&&
+
+Say a Hail Mary for the deceased members of your family.
+
+&&
+
+Come Holy Spirit, guide me to Heaven where I will be God's child for all eternity.
+
+&&
+
+Eternal Father, I offer Thee the Most Precious Blood of Thy Divine Son, Jesus in union  with the masses said throughout the world today, for all the holy souls in purgatory. Amen.
+
+&&
+
+Eternal Father, I offer Thee the Most Precious Blood of Thy Divine Son, Jesus in union  with the masses said throughout the world today, for sinners everywhere, for sinners in the universal church, those in my own home and within my family. Amen.
+
+&&
+
+Say a Hail Mary for someone that bothers you.
+
+&&
+
+Look at something God has created and praise him for it.
+
+&&
+
+Ask God to help you do His will and keep His commandments.
+
+&&
+
+Ask Jesus to teach you how to pray.
+
+&&
+
+Ask God to help you to know, love and serve Him as you should.
+
+&& 
+
